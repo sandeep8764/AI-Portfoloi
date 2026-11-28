@@ -1,36 +1,110 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Sandeep Kumar | AI Engineer & Full-Stack Developer Portfolio
 
-## Getting Started
+A modern, responsive, and interactive personal portfolio built with **Next.js, TypeScript, Tailwind CSS, and Framer Motion**.
 
-First, run the development server:
+This portfolio showcases my journey as a Software Developer, my technical expertise in AI & LLM Engineering, Full-Stack Development, personal projects, and achievements.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 About Me
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Hi, I'm **Sandeep Kumar**, an undergraduate student pursuing B.Tech in Electronics and Communication Engineering at **National Institute of Technology Delhi (NIT Delhi)**, graduating in 2027.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+I am passionate about building intelligent applications, AI-powered systems, scalable backend services, and modern web experiences.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+My interests include:
+- AI & LLM Engineering
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and LangGraph
+- Full-Stack Web Development
+- Backend Engineering
+- Data Structures & Algorithms
 
-## Learn More
+## 🛠️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+### Frontend Development
+- Next.js
+- React.js
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- HTML5 & CSS3
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Backend Development
+- Python
+- FastAPI
+- Node.js
+- Express.js
+- REST APIs
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### AI & LLM Engineering
+- LangGraph
+- Retrieval-Augmented Generation (RAG)
+- OpenAI API
+- Anthropic API
+- MCP
+- Embeddings
+- Vector Databases
 
-## Deploy on Vercel
+### Databases
+- PostgreSQL
+- MySQL
+- MongoDB
+- pgvector
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Cloud & Developer Tools
+- AWS (EC2, S3, IAM)
+- Git & GitHub
+- Linux
+- VS Code
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 💻 Featured Projects
+
+### 1. FoodBridge – Surplus Food Redistribution Platform
+
+**Tech Stack:** React.js, Node.js, Express.js, MySQL
+
+A full-stack platform connecting restaurants, caterers, and event organizers with nearby shelters and NGOs to redistribute surplus food and reduce food waste.
+
+Key Features:
+- Food donation management
+- Role-based authentication
+- NGO and volunteer workflows
+- Analytics dashboard
+- Tracking meals saved and CO2 offset
+- Database supporting 1000+ donation records
+
+### 2. RAG-Based AI Document Assistant
+
+**Tech Stack:** Python, FastAPI, React.js, MongoDB Atlas Vector Search, Sentence Transformers, Groq API, JWT
+
+An AI-powered document assistant that allows users to upload documents and retrieve context-aware answers through natural language queries.
+
+Key Features:
+- Document upload and processing
+- Text chunking and embeddings
+- Semantic search
+- Retrieval-Augmented Generation
+- Llama 3.1 integration through Groq API
+- Context-aware answers with source citations
+- Conversational memory
+- JWT authentication
+
+### 3. URL Shortener
+
+**Tech Stack:** Node.js, Express.js, MongoDB, EJS, JWT, QR Code
+
+A full-stack URL shortening application with custom short URLs, authentication, QR code generation, and link analytics.
+
+Key Features:
+- Custom URL generation
+- QR code generation
+- Visit-history analytics
+- URL expiration management
+- JWT authentication
+- Secure link management
+
+## 🏆 Achievements
+
+- Solved **400+ Data Structures & Algorithms problems** on LeetCode.
+- Secured **2nd Prize at DTU Hackathon** for developing a Smart Blood Donation Application.
+- Received the **Best Athlete Award at ZEAL 2026**.
+- Recognized as
